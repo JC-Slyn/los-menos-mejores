@@ -58,3 +58,4 @@ class Paddle:
             3,
             border_radius=6
         )
+        #pobre juan 
