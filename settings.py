@@ -22,3 +22,4 @@ PADDLE_SPEED = 7
 # Pelota
 BALL_RADIUS = 10
 BALL_SPEED = 5
+# juan perdon
